@@ -6,8 +6,10 @@ authors:
   - family-names: Hopp
     given-names: Jeff
     affiliation: QNTx Labs
+    orcid: "https://orcid.org/0009-0006-8384-316X"
 version: 1.0.0
 date-released: 2026-08-12
+doi: "10.5281/zenodo.21907932"
 url: "https://www.qntxlabs.com/research/syntax-methods-note-v1.0"
 repository-code: "https://github.com/hopp2it/syntax-methods-note"
 abstract: >-
@@ -26,9 +28,11 @@ preferred-citation:
   authors:
     - family-names: Hopp
       given-names: Jeff
+      orcid: "https://orcid.org/0009-0006-8384-316X"
   title: "SYNTAX: A Human-AI Collaboration Protocol for Durable Agent Work"
   year: 2026
   version: 1.0.0
+  doi: "10.5281/zenodo.21907932"
   publisher:
     name: QNTx Labs
   url: "https://www.qntxlabs.com/research/syntax-methods-note-v1.0"
