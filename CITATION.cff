@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use or discuss this methods note, please cite it using the metadata below."
+title: "SYNTAX: A Human-AI Collaboration Protocol for Durable Agent Work"
+type: report
+authors:
+  - family-names: Hopp
+    given-names: Jeff
+    affiliation: QNTx Labs
+version: 1.0.0
+date-released: 2026-08-12
+url: "https://www.qntxlabs.com/research/syntax-methods-note-v1.0/"
+repository-code: "https://github.com/hopp2it/syntax-methods-note"
+abstract: >-
+  A methods note describing a six-stage human-AI collaboration loop for
+  carrying context across sessions and converting AI-assisted activity into
+  durable, inspectable assets.
+keywords:
+  - human-AI collaboration
+  - AI agents
+  - knowledge management
+  - reproducible workflows
+  - software engineering
+license: other
+preferred-citation:
+  type: report
+  authors:
+    - family-names: Hopp
+      given-names: Jeff
+  title: "SYNTAX: A Human-AI Collaboration Protocol for Durable Agent Work"
+  year: 2026
+  version: 1.0.0
+  publisher:
+    name: QNTx Labs
+  url: "https://www.qntxlabs.com/research/syntax-methods-note-v1.0/"

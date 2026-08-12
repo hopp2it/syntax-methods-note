@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">SYNTAX durable agent-work loop</title>
+  <desc id="desc">Six stages form a continuous loop: session log, memory, consolidation, mechanical enforcement, cross-model adversarial review, and standardized close. Standardized close feeds the next session log.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#02060a"/>
+      <stop offset="1" stop-color="#0a0f14"/>
+    </linearGradient>
+    <filter id="cyanGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#00f0ff"/>
+    </marker>
+    <style>
+      .label { font: 700 18px 'Arial', sans-serif; fill: #ffffff; }
+      .detail { font: 400 13px 'Arial', sans-serif; fill: #c8d4d8; }
+      .num { font: 700 14px 'Courier New', monospace; fill: #00f0ff; }
+      .box { fill: #0a0f14; stroke: #00f0ff; stroke-width: 2; rx: 18; }
+      .box-alt { fill: #0a0f14; stroke: #ff00cc; stroke-width: 2; rx: 18; }
+      .arrow { fill: none; stroke: #00f0ff; stroke-width: 3; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect width="1200" height="760" rx="24" fill="url(#bg)"/>
+  <text x="60" y="68" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#ffffff">SYNTAX durable agent-work loop</text>
+  <text x="60" y="100" font-family="Courier New, monospace" font-size="14" fill="#00f0ff">EVIDENCE -&gt; LEARNING -&gt; ENFORCEMENT -&gt; VERIFIED HANDOFF</text>
+
+  <path class="arrow" d="M 350 225 L 440 225"/>
+  <path class="arrow" d="M 760 225 L 850 225"/>
+  <path class="arrow" d="M 1010 310 C 1010 370 1010 390 1010 450"/>
+  <path class="arrow" d="M 850 535 L 760 535"/>
+  <path class="arrow" d="M 440 535 L 350 535"/>
+  <path class="arrow" d="M 190 450 C 70 420 70 270 190 310"/>
+
+  <g transform="translate(30 140)">
+    <rect class="box" width="320" height="170"/>
+    <text class="num" x="24" y="34">01</text>
+    <text class="label" x="24" y="66">SESSION LOG</text>
+    <text class="detail" x="24" y="98">Capture actions, evidence,</text>
+    <text class="detail" x="24" y="120">corrections, costs, and risk.</text>
+  </g>
+  <g transform="translate(440 140)">
+    <rect class="box-alt" width="320" height="170"/>
+    <text class="num" x="24" y="34">02</text>
+    <text class="label" x="24" y="66">MEMORY</text>
+    <text class="detail" x="24" y="98">Route durable knowledge;</text>
+    <text class="detail" x="24" y="120">keep open defects separate.</text>
+  </g>
+  <g transform="translate(850 140)">
+    <rect class="box" width="320" height="170"/>
+    <text class="num" x="24" y="34">03</text>
+    <text class="label" x="24" y="66">CONSOLIDATION</text>
+    <text class="detail" x="24" y="98">Merge, challenge, retire,</text>
+    <text class="detail" x="24" y="120">and nominate patterns.</text>
+  </g>
+  <g transform="translate(850 450)">
+    <rect class="box-alt" width="320" height="170"/>
+    <text class="num" x="24" y="34">04</text>
+    <text class="label" x="24" y="66">MECHANICAL ENFORCEMENT</text>
+    <text class="detail" x="24" y="98">Turn checkpoint discipline</text>
+    <text class="detail" x="24" y="120">into gates and validators.</text>
+  </g>
+  <g transform="translate(440 450)">
+    <rect class="box" width="320" height="170"/>
+    <text class="num" x="24" y="34">05</text>
+    <text class="label" x="24" y="66">ADVERSARIAL REVIEW</text>
+    <text class="detail" x="24" y="98">Use an independent model</text>
+    <text class="detail" x="24" y="120">context to attack the result.</text>
+  </g>
+  <g transform="translate(30 450)">
+    <rect class="box-alt" width="320" height="170"/>
+    <text class="num" x="24" y="34">06</text>
+    <text class="label" x="24" y="66">STANDARDIZED CLOSE</text>
+    <text class="detail" x="24" y="98">Reconcile state, plan, proof,</text>
+    <text class="detail" x="24" y="120">tests, ledger, and handoff.</text>
+  </g>
+
+  <text x="600" y="702" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#c8d4d8">Close becomes the verified starting state for the next session.</text>
+</svg>
+
