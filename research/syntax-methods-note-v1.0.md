@@ -6,7 +6,7 @@ Author: Jeff Hopp, QNTx Labs
 Version: 1.0.0  
 Published: 2026-08-12  
 Protocol implementation observed: SYNTAX AI v6.8.0  
-Canonical record: https://www.qntxlabs.com/research/syntax-methods-note-v1.0/  
+Canonical record: https://www.qntxlabs.com/research/syntax-methods-note-v1.0  
 
 ## Abstract
 
@@ -226,7 +226,7 @@ this note should be cited rather than an undated web summary.
 
 Hopp, J. (2026). *SYNTAX: A Human-AI Collaboration Protocol for Durable Agent
 Work* (Methods Note v1.0). QNTx Labs. Version 1.0.0.
-https://www.qntxlabs.com/research/syntax-methods-note-v1.0/
+https://www.qntxlabs.com/research/syntax-methods-note-v1.0
 
 ## Artifact integrity
 
